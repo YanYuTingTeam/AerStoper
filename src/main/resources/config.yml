@@ -1,0 +1,13 @@
+enabled: false
+time: '06:00:00' # hh:mm:ss.
+announces:
+  t1:
+    msg: '&c服务器将在&e&l{timeleft#ss} &c秒后关闭!' # {timeleft#<timeleft format>}
+    timeleft: [600,300,600] # 距离关服多少秒时播报一次
+    #time: ["hh:mm:ss#05:00:00"] # 在hh:mm:ss的格式下，每天上午5点播报一次
+  t2:
+    msg: '&c服务器关闭倒计时: &d&l{timeleft#ss}'
+    timeleft: [30,10,5,4,3,2,1]
+  t3:
+    msg: '&e服务器将于每天 {stoptime#hh时mm分ss秒} 定时关闭!' # {stoptime#<time format, 如 hh:mm:ss、mm:ss等>}
+    time: ["hh:mm:ss#00:00:00","mm:ss#00:00"] # 每天0点播报一次，并且每个小时的00:00都播报一次

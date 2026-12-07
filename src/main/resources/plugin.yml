@@ -1,0 +1,12 @@
+name: AerStoper
+version: '${project.version}'
+main: com.aermini.stoper.AerStoper
+author: AerMini
+commands:
+  aerstoper:
+    description: 重载自动关服配置
+    usage: /aerstoper reload
+permissions:
+  aerstoper.reload:
+    description: 重载 AerStoper 配置
+    default: op
